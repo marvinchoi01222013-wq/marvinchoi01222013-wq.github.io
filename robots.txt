@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://marvinchoi01222013-wq.github.io/sitemap.xml
+Sitemap: https://marvinchoi01222013-wq.github.io/gantum/sitemap.xml
