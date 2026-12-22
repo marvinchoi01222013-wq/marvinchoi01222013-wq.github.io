@@ -1,4 +1,7 @@
+# Public guides and the group planner are listed below.
+# Account and activity pages must remain crawlable for their noindex directives.
 User-agent: *
 Allow: /
+
 Sitemap: https://marvinchoi01222013-wq.github.io/sitemap.xml
 Sitemap: https://marvinchoi01222013-wq.github.io/gantum/sitemap.xml
